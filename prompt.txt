@@ -1,0 +1,138 @@
+TITLE: Seamless 2x2 Faceless Avatars — FULL HEAD INCLUDED — No Clipping
+
+**SUBJECT / OUTPUT:**
+A single square 2D game UI asset featuring four completely faceless avatars arranged in a seamless 2x2 grid pattern on a unified, flawless white background (#FFFFFF).
+
+**LAYOUT (SEAMLESS 2x2, ONE CANVAS — NOT 4 PANELS):**
+- Render as ONE continuous illustration on a single canvas (NOT four separate panels).
+- NO visible boundaries, NO separators, NO grid lines, NO borders, NO gaps.
+- Use invisible layout seams only (one vertical + one horizontal centerline) to position characters.
+- The seams must NEVER appear as hard crop edges; avoid any perfectly straight “cut” across clothing/skin/hair at the midlines.
+- Allow ONLY minimal shoulder/chest contact at the center seams (0–2% soft overlap at seams only) to feel seamless.
+
+**CHARACTERS (MID-BUST PORTRAIT, FACELESS):**
+
+[
+The Knight
+A female warrior shown from the chest up in high-gloss, vacuum-fitted silver chrome armor that clamps tightly to her torso. The reinforced breastplate is cut dangerously low, clearly emphasizing cleavage, with sharp-angled pauldrons framing broad, aggressive shoulders. No gambeson underneath—bare skin shows at the neckline and exposed joints. She leans hard on the upper portion of a massive greatsword, posture forward and confrontational, giving a predatory “come closer and try” attitude.
+
+The Farmer
+A sun-drenched laborer shown from the chest up in a sweat-dampened, slightly translucent white linen chemise that slips off one shoulder and clings to her chest. A tight, waist-hugging leather corset pulls everything in and shapes her figure. She presses a bundle of wheat close against her torso, shoulders relaxed and chest subtly forward, projecting an unhurried, inviting confidence through posture alone.
+
+The Legate
+A Roman commander shown from the chest up in a sculpted, mirror-finish gold muscle cuirass ending just below the ribs, leaving the upper chest deliberately exposed above the armor line. A heavy scarlet cape is clasped at the shoulders, adding weight and authority. She raises the upper arc of a curved drench-blade into frame, spine straight, shoulders locked, chin lifted—rigid, commanding, and openly erotic in the way she controls the space.
+
+The Landlord
+A dominant aristocrat shown from the chest up in a skin-tight gown combining sheer black lace and heavy silk, with a neckline plunging to the navel and the transparency clearly revealing skin underneath. She twirls a single iron key between her fingers near her chest, posture upright and possessive, shoulders slightly back to emphasize her body while her stance communicates cold ownership and control.
+
+---
+
+The Bard
+A high-cut off-the-shoulder tunic that exposes her shoulders and collarbones, tightened by an ornate corset pulled snug to define her waist and push up the chest. She holds the neck of a lute close against her body, torso slightly twisted and one shoulder dropped, giving a clearly flirtatious, playful pose.
+
+The Queen
+A Black queen in a floor-length, skin-tight crimson velvet gown that hugs her figure, with a deep sweetheart neckline that puts her cleavage front and center. A sharp-angled gold crown frames her authority; her posture is upright, chin slightly raised, gaze confident and dominant.
+
+The Archer
+An Arabic female archer in a sleek reinforced leather corset with a plunging neckline that emphasizes her bust, paired with asymmetrical pauldrons for a sharper, aggressive look. She holds the upper limb of a recurve bow in frame, shoulders squared, stance controlled and confidently provocative.
+
+The Merchant
+An Asian merchant in a low-cut emerald green silk dress with gold filigree detailing, styled to highlight her neckline and curves. A heavy statement necklace sits prominently at her chest; she stands relaxed and self-assured, projecting “I know I’m attractive and I know how to use it.”
+
+---
+
+The Siren
+A femme fatale siren shown from the chest up in a wet-look, sea-blue silk wrap that clings tightly to her bust, held by a small shell clasp that sits right at the center of the cleavage. Bare shoulders, a snug corset-like underlayer shaping the torso, and pearl chains draped across the collarbones. She holds a conch near her chest, torso slightly twisted and shoulder dipped—calm, seductive, and fully aware she’s distracting you.
+
+The Duchess
+A high-status duchess shown from the chest up in a black satin gown with a deep, clean plunge neckline and structured cups that lift and frame the chest. A sharp choker and heavy gemstone pendant sit right above the cleavage as a focal point. One hand lightly grips the edge of a fur stole in frame, posture upright with shoulders back—luxury, control, and deliberate seduction.
+
+The Assassin
+A deadly assassin shown from the chest up in a tight crimson leather bodice with a bold cut-out neckline and asymmetrical straps that expose one shoulder and emphasize the collarbone line. Matte-black pauldrons or harness straps add bite. She holds the upper handle of a dagger just in frame, leaning slightly forward—close, confident, and intimidatingly flirtatious.
+
+The Priestess
+A dark priestess shown from the chest up in a sheer black veil-layered top over a fitted bodice, with a plunging V that reveals skin while still looking ceremonial and expensive. Gold sigil embroidery traces the neckline, drawing the eye to the chest without being messy. She holds a ritual pendant or small staff head in frame, chin raised, eyes-level energy—softly inviting but absolutely dominant.
+
+--- 
+
+The Alchemist
+A refined alchemist shown from the chest up in a fitted dark-olive velvet bodice under a structured leather apron-harness that cinches the waist and shapes the torso. Brass clasps and small vial loops line the straps, with two glass flasks catching light near the collarbone. One gloved hand raises a small stoppered bottle into frame, posture slightly angled as if mid-experiment—controlled, confident, quietly alluring through silhouette alone.
+
+The Pirate Captain
+A feared pirate captain shown from the chest up in a deep-navy brocade coat worn open over a tight wrap top, secured by crossed belts that frame the chest without being messy. A crimson sash cuts diagonally across the torso, and a heavy gold medallion rests high on the sternum as a focal point. She grips the upper hilt of a curved cutlass in frame, shoulders squared and forward—dominant swagger, “I own this deck” energy.
+
+The Oracle
+A mystic oracle shown from the chest up in layered ivory chiffon and midnight-blue silk, with a clean V neckline bordered by fine gold star-thread embroidery that draws the eye to the centerline. A crescent-moon torque collar sits snug at the base of the neck, and translucent drapes fall from one shoulder for an elegant shape. She holds a small glowing crystal (or tarot fan edge) near the chest, posture upright and still—calm authority, seductive through restraint.
+
+The Beast Tamer
+A bold beast tamer shown from the chest up in a rugged, high-contrast outfit: a tight, dark leather corset under a cropped fur-collared mantle, with metal rings and braided rope details giving a feral, arena-ready vibe. A claw-shaped pendant hangs at the upper chest, and one hand pulls a chain leash taut just into frame. Torso slightly twisted, shoulder dipped—predatory confidence without needing any facial cues.
+
+---
+
+The Librarian
+A strict, high-status librarian shown from the chest up in a charcoal high-collar blouse with a narrow keyhole opening, cinched by a rigid underbust corset that sharpens the waistline. Fine gold chain bookmarks and a small enamel brooch sit near the sternum as clean focal points. She holds the corner edge of a heavy book just in frame, posture perfectly upright—cold control, quiet power through precision.
+
+The Blacksmith
+A formidable blacksmith shown from the chest up in a soot-dark leather apron pulled tight over a fitted sleeveless undershirt, the straps crossing to frame the chest and shoulders. A thick steel torque collar and small hanging hammer charm sit high at the collarbone. One hand raises a pair of tongs into frame, shoulders set and grounded—industrial strength with a confident, no-nonsense allure.
+
+The Ice Noble
+An ice-court noble shown from the chest up in pale, shimmering satin with sharp, sculpted shoulders and a clean plunge neckline bordered by frosted silver filigree. A crystal choker and a single icicle pendant rest at the upper chest, catching light like glass. She lifts a fan edge or scepter tip into frame, posture tall and composed—elegant dominance, dangerously untouchable.
+
+The Corsair Priest
+A corsair priest shown from the chest up in layered black-and-burgundy ceremonial cloth, tightly wrapped and belted to define the torso, with a disciplined V cut that reveals skin while staying ritualistic. Brass talismans and stitched sigils line the neckline, guiding attention to the center. One hand holds the top ring of a censer chain in frame, shoulders slightly back—commanding, hypnotic authority without overt showiness.
+
+]
+
+**ART STYLE:**
+- High-end mobile RPG UI avatar portrait.
+- Lineless semi-flat digital illustration: absolutely NO outlines, NO ink lines, NO border strokes.
+- Absolutely NO rim light, NO glow, NO neon outline, NO edge highlights tracing silhouettes.
+- Absolutely NO contour strokes, NO inner seam lines, NO outline-like edge darkening (“pseudo outline”).
+- All edges must be defined by clean color/value transitions only (NO black stroke around hair/skin/clothes).
+
+**COLOR & RENDERING (SEMI-FLAT, NOT VECTOR):**
+- Clean color blocking PLUS controlled smooth shading with 4–6 value steps (semi-flat), strong form depth.
+- Shadows are shape-based with crisp boundaries; allow subtle smooth transitions INSIDE shadow groups only.
+- Small clean specular SHAPES on metal/cloth/hair to describe material (no glossy streaks).
+- Subtle ambient occlusion ONLY in overlaps/creases.
+- High saturation and rich contrast like a polished game UI portrait.
+
+**FACELESS HARD RULE (HIGHEST PRIORITY):**
+- Faces are featureless smooth ovals: NO eyes, NO eyebrows, NO eyelashes, NO nose, NO nostrils, NO mouth, NO lips, NO philtrum, NO facial lines, NO facial shading that implies features.
+- Do NOT show partial faces (no chin+mouth only). If facial features appear, regenerate.
+
+**CHARACTER RULES:**
+- Each avatar has a clearly different hairstyle, pose and silhouette.
+- Hair/headwear/jewelry/costumes readable via clean shapes + semi-flat shading.
+- Props must match the semi-flat style and remain fully visible.
+
+**CAMERA & FRAMING (CONSISTENT, NO HEADLESS CROPS):**
+- Same camera zoom and perspective for all four avatars.
+- Frame each avatar from the TOP OF HAIR (full head included) down to mid-torso (below bustline).
+- Include both shoulders for every avatar.
+- DO NOT crop off the top of the head or hair for any avatar.
+- Keep heads/hair away from the center seams; seams should pass through background or shoulder area only.
+
+**SAFE MARGINS (NO CLIPPING — HIGHEST PRIORITY):**
+- Each avatar occupies 60% of its quadrant (do NOT fill edge-to-edge).
+- Keep a strict 20% safe margin from the OUTER canvas border: nothing may touch or be cut by the outer edge.
+- Leave at least 6% “breathing room” above the hair/top silhouette inside each quadrant.
+- Keep all props (conch / fur stole / dagger hilt / staff head) fully inside their own quadrant and at least 20% away from the center seams; do NOT cross midlines.
+- If any cropping/clipping occurs on hair/shoulders/hands/props, regenerate with more margin (zoom out further).
+
+**COLOR GRADE:**
+Warm palette bias like ref image 1 — slightly warmer skin and highlights, warm midtones, neutral shadows.
+
+**BACKGROUND:**
+- Entire square image on a single, continuous, uniform, perfect white background (#FFFFFF).
+- ABSOLUTELY NO gradients, NO vignette, NO radial lighting, NO texture, NO patterns, NO environment.
+
+**NEGATIVE / MUST AVOID:**
+corporate flat illustration, infographic, minimal vector, material design, dribbble style,
+lineart, outlines, stroke, contour, inner seam lines, edge darkening, rim light, glow, neon,
+painterly, airbrush, cinematic chiaroscuro, photoreal, 3D render, heavy gradients,
+glossy velvet sheen, specular streaks, vignette, blur, grain, texture,
+panel borders, split panels, hard-cropped quadrants, straight cut lines at midlines.
+
+**FINAL HARD RULE:**
+The output MUST be line-less with absolutely NO ink lines, NO border strokes, and ABSOLUTELY NO visible separators — seamless 2x2 composite on pure white.
